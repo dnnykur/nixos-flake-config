@@ -9,6 +9,5 @@
     ./users.nix
     ./packages.nix
     ./nix-ld.nix
-    ./plymouth.nix
   ];
 }
