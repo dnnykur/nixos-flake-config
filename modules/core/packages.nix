@@ -7,28 +7,20 @@
     wget
     curl
     htop
-    fastfetch
+    fastfetch # Root antum butuh Fastfetch?
     pciutils
     usbutils
-    libreoffice-qt
-    zed-editor
     nil
     nixd
-    protonplus
     btop
-    vesktop
-    easyeffects
-    mpv
-    telegram-desktop
-    brave
   ];
 
   programs.steam = {
     enable = true;
   };
-
+  # TODO: Refactor if needed
   services.flatpak.enable = true;
-  programs.firefox.enable = true;
+  programs.firefox.enable = true; # bisa dibikin user wide
   programs.virt-manager.enable = true;
 
   virtualisation.libvirtd = {
